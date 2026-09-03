@@ -1,7 +1,35 @@
-h1{
-    color: #ff758c;
+/* 전체 배경 (어두운 테마) */
+body {
+    background-color: #17151e; /* 이미지와 유사한 어두운 배경색 */
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 40px;
 }
 
-h2{
-    color: blueviolet;
+/* 도서관 컨테이너 (3열 그리드 레이아웃) */
+.library-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3열로 배치 */
+    gap: 30px; /* 책들 사이의 간격 */
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* 개별 책 카드 */
+.book-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    cursor: pointer;
+}
+
+/* 책 표지 이미지 (현재는 이미지가 없으므로 회색 박스로 대체) */
+.book-cover {
+    width: 100%;
+    aspect-ratio: 2 / 3; /* 일반적인 책 표지 비율 */
+    background-color: #2c2938; /* 표지 대체 색상 */
+    border-radius: 4px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
 }
