@@ -1,0 +1,82 @@
+/* 화면 전체 배경 및 중앙 정렬 */
+.app-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f7f6;
+    font-family: 'Pretendard', -apple-system, sans-serif;
+}
+
+/* 메인 정보 카드 */
+.status-card {
+    background: #ffffff;
+    padding: 40px 50px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+/* 수용 인원 텍스트 */
+.status-text {
+    font-size: 24px;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* 인원수(숫자) 강조 */
+.status-text .count {
+    font-size: 32px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+/* 버튼 컨테이너 */
+.button-group {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+/* 공통 버튼 스타일 */
+.btn {
+    padding: 14px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+/* 입장 버튼 */
+.btn-enter {
+    background-color: #2563eb;
+    color: white;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.btn-enter:hover {
+    background-color: #1d4ed8;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.3);
+    transform: translateY(-2px);
+}
+
+/* 퇴장 버튼 */
+.btn-exit {
+    background-color: #ef4444;
+    color: white;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.2);
+}
+
+.btn-exit:hover {
+    background-color: #dc2626;
+    box-shadow: 0 6px 16px rgba(239, 68, 68, 0.3);
+    transform: translateY(-2px);
+}
