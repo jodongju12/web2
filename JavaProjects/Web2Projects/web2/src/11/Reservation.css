@@ -1,0 +1,433 @@
+
+/* =========================
+   기본 설정
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Arial", sans-serif;
+}
+
+/* =========================
+   전체 배경
+========================= */
+
+.reservation-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+
+    background:
+            radial-gradient(
+                    circle at top left,
+                    #1e3a8a,
+                    transparent 40%
+            ),
+            linear-gradient(
+                    135deg,
+                    #0f172a,
+                    #1e293b,
+                    #172554
+            );
+}
+
+/* =========================
+   예약 카드
+========================= */
+
+.reservation-card {
+    width: 100%;
+    max-width: 480px;
+
+    padding: 40px;
+
+    background: #ffffff;
+
+    border-radius: 24px;
+
+    box-shadow:
+            0 20px 60px rgba(0, 0, 0, 0.3);
+
+    transition: 0.3s;
+}
+
+.reservation-card:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================
+   상단 아이콘
+========================= */
+
+.reservation-icon {
+    width: 75px;
+    height: 75px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 20px;
+
+    border-radius: 20px;
+
+    background: #dbeafe;
+
+    font-size: 38px;
+}
+
+/* =========================
+   제목
+========================= */
+
+.reservation-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.reservation-header span {
+    color: #3b82f6;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+.reservation-header h1 {
+    color: #1e293b;
+
+    font-size: 30px;
+    font-weight: 800;
+
+    margin: 12px 0;
+}
+
+.reservation-header p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* =========================
+   입력 영역
+========================= */
+
+.reservation-section {
+    margin-bottom: 28px;
+}
+
+.section-title {
+    display: block;
+
+    color: #334155;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    margin-bottom: 13px;
+}
+
+/* =========================
+   조식 영역
+========================= */
+
+.breakfast-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px;
+
+    background: #f1f5f9;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.breakfast-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.breakfast-icon {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #fef3c7;
+    border-radius: 12px;
+
+    font-size: 23px;
+}
+
+.breakfast-info strong {
+    color: #1e293b;
+    font-size: 14px;
+}
+
+.breakfast-info p {
+    color: #94a3b8;
+    font-size: 11px;
+    margin: 5px 0 0;
+}
+
+.choice-text {
+    color: #3b82f6;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* =========================
+   체크박스 스위치
+========================= */
+
+.switch {
+    position: relative;
+
+    display: inline-block;
+
+    width: 48px;
+    height: 26px;
+
+    flex-shrink: 0;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+
+    cursor: pointer;
+
+    inset: 0;
+
+    background: #cbd5e1;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+
+    position: absolute;
+
+    width: 20px;
+    height: 20px;
+
+    left: 3px;
+    bottom: 3px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+    background: #3b82f6;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(22px);
+}
+
+/* =========================
+   방문객 입력
+========================= */
+
+.guest-box {
+    display: flex;
+    align-items: center;
+
+    padding: 5px 15px;
+
+    background: #f8fafc;
+
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+.guest-box:focus-within {
+    border-color: #3b82f6;
+
+    box-shadow:
+            0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+.guest-icon {
+    font-size: 22px;
+    margin-right: 12px;
+}
+
+.guest-box input {
+    width: 100%;
+
+    padding: 12px 5px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #1e293b;
+
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.guest-unit {
+    color: #64748b;
+    font-weight: bold;
+}
+
+.help-text {
+    color: #94a3b8;
+    font-size: 11px;
+    margin-top: 9px;
+}
+
+/* =========================
+   예약 요약
+========================= */
+
+.reservation-summary {
+    padding: 18px;
+
+    margin-top: 30px;
+    margin-bottom: 25px;
+
+    background: #eff6ff;
+
+    border-radius: 14px;
+    border: 1px solid #dbeafe;
+}
+
+.reservation-summary h3 {
+    color: #1e40af;
+
+    font-size: 14px;
+
+    margin: 0 0 15px;
+}
+
+.reservation-summary div {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 8px 0;
+
+    font-size: 13px;
+}
+
+.reservation-summary span {
+    color: #64748b;
+}
+
+.reservation-summary strong {
+    color: #2563eb;
+}
+
+/* =========================
+   제출 버튼
+========================= */
+
+.reservation-button {
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+            135deg,
+            #2563eb,
+            #1d4ed8
+    );
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+            0 8px 20px rgba(37, 99, 235, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+.reservation-button:hover {
+    transform: translateY(-3px);
+
+    background: linear-gradient(
+            135deg,
+            #1d4ed8,
+            #1e40af
+    );
+
+    box-shadow:
+            0 12px 25px rgba(37, 99, 235, 0.35);
+}
+
+.reservation-button:active {
+    transform: scale(0.97);
+}
+
+/* =========================
+   하단 문구
+========================= */
+
+.reservation-footer {
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #cbd5e1;
+
+    font-size: 9px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+/* =========================
+   모바일 대응
+========================= */
+
+@media (max-width: 500px) {
+
+    .reservation-container {
+        padding: 15px;
+    }
+
+    .reservation-card {
+        padding: 28px 20px;
+    }
+
+    .reservation-header h1 {
+        font-size: 26px;
+    }
+}
