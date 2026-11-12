@@ -1,0 +1,56 @@
+
+/* 온도 단위 */
+.temperature-unit {
+    color: #94a3b8;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+/* 초기화 버튼 */
+.reset-button {
+    width: 90%;
+    padding: 12px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 12px;
+    background: #3b82f6;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reset-button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* 온도 정보 카드 */
+.temperature-info {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.info-card {
+    flex: 1;
+    padding: 15px 8px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.info-card span {
+    font-size: 24px;
+}
+
+.info-card p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.info-card strong {
+    color: #2563eb;
+    font-size: 18px;
+}
