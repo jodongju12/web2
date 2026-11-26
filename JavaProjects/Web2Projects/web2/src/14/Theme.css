@@ -1,0 +1,169 @@
+/* 전체 화면 컨테이너 및 부드러운 색상 전환 */
+.theme-container {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+    transition: background 0.5s cubic-bezier(0.4, 0, 0.2, 1), color 0.5s ease;
+    overflow: hidden;
+    position: relative;
+}
+
+/* 라이트 모드 배경 (은은한 파스텔 메쉬 그라데이션) */
+.theme-container.light {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #1e293b;
+}
+
+/* 다크 모드 배경 (깊이감 있는 미드나잇 블루-블랙) */
+.theme-container.dark {
+    background: radial-gradient(circle at top left, #1e1b4b, #0f172a 60%, #020617 100%);
+    color: #f8fafc;
+}
+
+/* 배경 장식용 빛나는 원 (블러 효과) */
+.theme-container::before,
+.theme-container::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: 0;
+    transition: all 0.6s ease;
+}
+
+.theme-container.light::before {
+    width: 300px;
+    height: 300px;
+    background: rgba(99, 102, 241, 0.25);
+    top: 15%;
+    left: 20%;
+}
+
+.theme-container.light::after {
+    width: 250px;
+    height: 250px;
+    background: rgba(236, 72, 153, 0.2);
+    bottom: 15%;
+    right: 20%;
+}
+
+.theme-container.dark::before {
+    width: 350px;
+    height: 350px;
+    background: rgba(79, 70, 229, 0.3);
+    top: 10%;
+    left: 18%;
+}
+
+.theme-container.dark::after {
+    width: 300px;
+    height: 300px;
+    background: rgba(14, 165, 233, 0.25);
+    bottom: 10%;
+    right: 18%;
+}
+
+/* 중앙 글래스모피즘 카드 */
+.glass-card {
+    position: relative;
+    z-index: 1;
+    max-width: 440px;
+    width: 100%;
+    padding: 3rem 2.5rem;
+    border-radius: 24px;
+    text-align: center;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    transition: all 0.4s ease;
+}
+
+.theme-container.light .glass-card {
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+.theme-container.dark .glass-card {
+    background: rgba(30, 41, 59, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* 상단 모드 뱃지 */
+.theme-badge {
+    display: inline-block;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.theme-container.light .theme-badge {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+.theme-container.dark .theme-badge {
+    background: rgba(99, 102, 241, 0.25);
+    color: #a5b4fc;
+}
+
+/* 타이틀 및 본문 텍스트 */
+.theme-title {
+    font-size: 1.65rem;
+    font-weight: 800;
+    margin: 0 0 0.75rem 0;
+    letter-spacing: -0.02em;
+}
+
+.theme-desc {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0 0 2.2rem 0;
+    opacity: 0.8;
+}
+
+/* 테마 변경 버튼 */
+.theme-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.9rem 1.8rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.theme-container.light .theme-btn {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.35);
+}
+
+.theme-container.dark .theme-btn {
+    background: linear-gradient(135deg, #f59e0b, #fbbf24);
+    color: #0f172a;
+    box-shadow: 0 8px 20px rgba(245, 158, 11, 0.35);
+}
+
+.theme-btn:hover {
+    transform: translateY(-3px);
+}
+
+.theme-btn:active {
+    transform: translateY(0) scale(0.97);
+}
